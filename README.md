@@ -665,5 +665,4 @@ If you encounter any issues or have questions:
 **Made with ❤️ for combating misinformation**
 
 *Last Updated: February 2026*
-#   P r o t o t y p e - A I - P o w e r e d - F a k e - N e w s - D e t e c t i o n - S y s t e m - T A O - O p t i m i z e d  
- 
+#
